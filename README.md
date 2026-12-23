@@ -1,17 +1,17 @@
 <h1 align="center">Adam Arfa</h1>
-<p align="center">Backend Developer — API, PostgreSQL, &amp; Self-Hosted Deployment</p>
+<p align="center">Backend Developer &amp; Vibe Coder — API, PostgreSQL, &amp; AI-Assisted Workflows</p>
 
 ---
 
 ### About
-- Building backend APIs and web applications with **TypeScript (Node.js/Hono)**, **PostgreSQL**, and **Docker**.
-- Focused on clean schemas, auth/RBAC, real-DB testing, and self-hosted deployment on **Proxmox / VPS**.
-- Also built custom **MCP (Model Context Protocol)** integrations and tinkered with **Python**, **C#/.NET**, and **MQTT/IoT**.
+- Building backend APIs and web apps using a **vibe coding** (spec-first, AI-assisted) workflow.
+- Main focus: **TypeScript (Node.js/Hono)**, **PostgreSQL**, auth/RBAC, real-DB testing, and self-hosted deployment (**Docker / Proxmox**).
+- Also maintaining [VibeCode](https://github.com/adamarfa1210/VibeCode) (my AI project-memory workflow), building custom **MCP** integrations, and tinkering with **Python**, **C#/.NET**, and **MQTT/IoT**.
 - Currently learning **Rust**.
 
 ---
 
-### Stack
+### Backend Stack
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
@@ -23,6 +23,16 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
 </p>
+
+### Vibe Coding Tools
+<p>
+  <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+</p>
+
+- **[VibeCode](https://github.com/adamarfa1210/VibeCode)** — spec-first &amp; slice-based workflow for AI-assisted development.
+- **MCP Servers** — custom MCP servers, Chrome MCP, and FigCraft MCP.
 
 ---
 
